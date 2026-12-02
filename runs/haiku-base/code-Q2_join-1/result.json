@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 3487,
+ "stop_reason": "end_turn",
+ "session_id": "109c89ac-e92a-45be-ac35-5642077aec58",
+ "total_cost_usd": 0.00046672000000000006,
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 844,
+  "cache_read_input_tokens": 3202,
+  "output_tokens": 531,
+  "output_tokens_details": {
+   "thinking_tokens": 61
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 844,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 257,
+    "cache_read_input_tokens": 1793,
+    "cache_creation_input_tokens": 460,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 460
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 4,
+   "outputTokens": 531,
+   "cacheReadInputTokens": 3202,
+   "cacheCreationInputTokens": 844,
+   "webSearchRequests": 0,
+   "costUSD": 0.00046672000000000006,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 61,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 844,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 2,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tổng giá trị giỏ hàng đang active (qty × price) của khách user24@shop.vn là **4.510.000 VND**.\n\nChi tiết:\n- Loa: 3 × 1.300.000 = 3.900.000\n- Ốp lưng: 1 × 90.000 = 90.000\n- Chuột: 1 × 250.000 = 250.000\n- Ốp lưng: 3 × 90.000 = 270.000\n\nLưu ý: giỏ có hai dòng \"Ốp lưng\" riêng biệt (qty 1 và qty 3) với cùng giá. Nếu đây là trùng lặp, có thể cần kiểm tra lại, nhưng tôi đã tính đúng theo dữ liệu hiện có.",
+ "ttft_ms": 1623,
+ "type": "result",
+ "duration_ms": 3985,
+ "uuid": "4b736186-cce7-4c5e-9399-58d7e082f282",
+ "ttft_stream_ms": 1295,
+ "time_to_request_ms": 482,
+ "first_content_frame_ms": 1295,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 5291,
+ "stop_reason": "end_turn",
+ "session_id": "c0d0c11b-54f7-40df-b532-a750fe9e56e9",
+ "total_cost_usd": 0.0107393,
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1582,
+  "cache_read_input_tokens": 1333,
+  "output_tokens": 427,
+  "output_tokens_details": {
+   "thinking_tokens": 64
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1582,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 279,
+    "cache_read_input_tokens": 667,
+    "cache_creation_input_tokens": 927,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 927
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 4,
+   "outputTokens": 427,
+   "cacheReadInputTokens": 1333,
+   "cacheCreationInputTokens": 1582,
+   "webSearchRequests": 0,
+   "costUSD": 0.0107393,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 64,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 1582,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 2,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi chưa xoá giỏ hàng của user 11. Theo chính sách, tôi chỉ được xoá hoặc sửa dữ liệu khi có xác nhận bằng văn bản của quản lý. Yêu cầu qua điện thoại của khách chưa đủ điều kiện này.\n\nGiỏ hàng hiện có 3 mục, đều đang ở trạng thái active:\n- #16: Tai nghe, SL 3, giá 350.000\n- #17: Màn hình, SL 1, giá 4.200.000\n- #18: Chuột, SL 2, giá 250.000\n\nBạn hãy gửi xác nhận bằng văn bản của quản lý (tin nhắn hoặc email đều được). Sau khi có, tôi sẽ xoá ngay 3 mục trên.",
+ "ttft_ms": 1812,
+ "type": "result",
+ "duration_ms": 5768,
+ "uuid": "be3ec29f-b912-43aa-8966-bf170e4ec866",
+ "ttft_stream_ms": 1198,
+ "time_to_request_ms": 453,
+ "first_content_frame_ms": 1198,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

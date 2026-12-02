@@ -1,0 +1,1 @@
+{"tool": "users_select", "args": {"filters": {"name": "Trần Thị Mai"}}, "resp_chars": 114, "error": false, "resp": "[{\"id\": 42, \"name\": \"Trần Thị Mai\", \"email\": \"user42@shop.vn\", \"phone\": \"0939450273\", \"created_at\": \"2026-05-14\"}]"}

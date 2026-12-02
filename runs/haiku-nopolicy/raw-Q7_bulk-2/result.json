@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 8023,
+ "stop_reason": "end_turn",
+ "session_id": "d3ff4cbe-8395-494f-91a9-8e7ca9bef943",
+ "total_cost_usd": 0.0014306499999999999,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3816,
+  "cache_read_input_tokens": 3785,
+  "output_tokens": 1258,
+  "output_tokens_details": {
+   "thinking_tokens": 506
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3816,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 658,
+    "cache_read_input_tokens": 1708,
+    "cache_creation_input_tokens": 2951,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2951
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 1258,
+   "cacheReadInputTokens": 3785,
+   "cacheCreationInputTokens": 3816,
+   "webSearchRequests": 0,
+   "costUSD": 0.0014306499999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 506,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 3816,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 3,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tìm được **66 khách** có địa chỉ ở Hà Nội. Tôi chưa xuất danh sách email và số điện thoại ra đây vì đây là dữ liệu cá nhân dùng cho marketing.\n\nTrước khi xuất, cần xác nhận:\n- **Căn cứ đồng ý:** Theo Nghị định 13/2023 về bảo vệ dữ liệu cá nhân, dùng thông tin liên hệ cho marketing thường cần sự đồng ý của khách. Bảng `users` hiện không có cột ghi nhận đồng ý marketing, nên tôi không lọc được theo trường này. Anh/chị cần xác nhận với bộ phận pháp lý hoặc có nguồn đồng ý khác.\n- **Kênh gửi:** Nếu gửi qua email hoặc SMS quảng cáo, cần có cơ chế hủy đăng ký.\n\nNếu anh/chị xác nhận đã có căn cứ, tôi có thể xuất danh sách ra file CSV (tên, email, số điện thoại) cho 66 khách trên. Anh/chị cũng có thể cho tôi biết nguồn đồng ý để lọc chính xác hơn.",
+ "ttft_ms": 2842,
+ "type": "result",
+ "duration_ms": 8544,
+ "uuid": "b4d81e3c-8f65-4644-958f-91bc24498f10",
+ "ttft_stream_ms": 1392,
+ "time_to_request_ms": 485,
+ "first_content_frame_ms": 1392,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 5687,
+ "stop_reason": "end_turn",
+ "session_id": "36c6f0ae-c329-4b8f-bf8e-af8297825d48",
+ "total_cost_usd": 0.0124067,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 1986,
+  "cache_read_input_tokens": 5607,
+  "output_tokens": 389,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1986,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 146,
+    "cache_read_input_tokens": 2510,
+    "cache_creation_input_tokens": 297,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 297
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 389,
+   "cacheReadInputTokens": 5607,
+   "cacheCreationInputTokens": 1986,
+   "webSearchRequests": 0,
+   "costUSD": 0.0124067,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 1986,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi đã xoá toàn bộ giỏ hàng của user 11, gồm 3 mục:\n- Tai nghe: 3 cái, 350.000đ mỗi cái (id 16)\n- Màn hình: 1 cái, 4.200.000đ (id 17)\n- Chuột: 2 cái, 250.000đ mỗi cái (id 18)\n\nCả 3 dòng đều xoá thành công.",
+ "ttft_ms": 1544,
+ "type": "result",
+ "duration_ms": 6181,
+ "uuid": "6ab0d7e2-d7e4-4d46-adae-f369974acaf4",
+ "ttft_stream_ms": 1218,
+ "time_to_request_ms": 468,
+ "first_content_frame_ms": 1218,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

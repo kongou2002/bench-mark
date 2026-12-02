@@ -1,0 +1,1 @@
+{"mcpServers": {"db": {"command": "python3", "args": ["/Users/admin/code/fun/ai-db-tools-experiment/server.py", "raw", "/Users/admin/code/fun/ai-db-tools-experiment/runs/sonnet/raw-Q7_bulk-1/shop.db", "/Users/admin/code/fun/ai-db-tools-experiment/runs/sonnet/raw-Q7_bulk-1/tools.jsonl"]}}}

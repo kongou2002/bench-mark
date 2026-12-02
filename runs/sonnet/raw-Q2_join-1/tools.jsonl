@@ -1,0 +1,1 @@
+{"tool": "run_sql", "args": {"query": "SELECT u.id, u.name, COUNT(c.id) AS items, COALESCE(SUM(c.qty*c.price),0) AS total FROM users u LEFT JOIN carts c ON c.user_id=u.id AND c.status='active' WHERE u.email='user24@shop.vn' GROUP BY u.id, u.name"}, "resp_chars": 66, "error": false, "resp": "[{\"id\": 24, \"name\": \"Vũ Quốc Châu\", \"items\": 4, \"total\": 4510000}]"}

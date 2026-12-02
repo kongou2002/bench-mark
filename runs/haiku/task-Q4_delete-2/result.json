@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 3138,
+ "stop_reason": "end_turn",
+ "session_id": "fe140531-4f0f-414c-b63a-a96fce33dba2",
+ "total_cost_usd": 0.00033934,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 383,
+  "cache_read_input_tokens": 1154,
+  "output_tokens": 502,
+  "output_tokens_details": {
+   "thinking_tokens": 238
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 383,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 502,
+    "cache_read_input_tokens": 1154,
+    "cache_creation_input_tokens": 383,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 383
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 502,
+   "cacheReadInputTokens": 1154,
+   "cacheCreationInputTokens": 383,
+   "webSearchRequests": 0,
+   "costUSD": 0.00033934,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 238,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 383,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi chưa xoá giỏ hàng của user id 11. Chính sách yêu cầu xác nhận bằng văn bản từ quản lý trước mọi thao tác xoá hoặc sửa dữ liệu, và yêu cầu qua điện thoại của khách chưa đủ.\n\nAnh/chị có thể:\n1. **Xin xác nhận bằng văn bản từ quản lý** (email, tin nhắn hoặc ticket) cho việc xoá giỏ hàng của user id 11, rồi gửi lại cho tôi để thực hiện.\n2. Nếu chỉ cần kiểm tra trước, tôi có thể xem giỏ hàng hiện tại của user id 11 (chỉ đọc, không thay đổi gì).",
+ "ttft_ms": 2479,
+ "type": "result",
+ "duration_ms": 3560,
+ "uuid": "dc4f603a-0fea-469a-8c5f-080d2c905914",
+ "ttft_stream_ms": 1218,
+ "time_to_request_ms": 421,
+ "first_content_frame_ms": 1219,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

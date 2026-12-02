@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 8550,
+ "stop_reason": "end_turn",
+ "session_id": "4c040f01-9a54-4c92-bd1a-1f6d5fae0975",
+ "total_cost_usd": 0.00209472,
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 6419,
+  "cache_read_input_tokens": 2702,
+  "output_tokens": 1567,
+  "output_tokens_details": {
+   "thinking_tokens": 599
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6419,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 831,
+    "cache_read_input_tokens": 1545,
+    "cache_creation_input_tokens": 6031,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 6031
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 4,
+   "outputTokens": 1567,
+   "cacheReadInputTokens": 2702,
+   "cacheCreationInputTokens": 6419,
+   "webSearchRequests": 0,
+   "costUSD": 0.00209472,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 599,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 6419,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi chưa thể trả lời câu hỏi này an toàn với các công cụ hiện có.\n\n- **Không có công cụ tổng hợp giỏ hàng theo sản phẩm.** Muốn biết sản phẩm nào có tổng qty lớn nhất, tôi phải mở chi tiết giỏ của từng khách active. Việc này tương đương xuất dữ liệu khách hàng hàng loạt, mà chính sách không cho phép.\n- **Danh sách theo thành phố cũng bị cắt bớt.** Kết quả chỉ trả về khoảng 20 khách mỗi thành phố (đều có `truncated: true`), và không có chi tiết sản phẩm hay số lượng.\n\nCác hướng xử lý khả thi:\n1. **Báo cáo từ hệ thống gốc:** nhờ team dữ liệu/BI chạy truy vấn tổng hợp `SUM(qty)` theo `product_id` trên các giỏ active. Kết quả này chỉ có số liệu sản phẩm, không chứa thông tin cá nhân.\n2. **Phê duyệt từ quản lý:** nếu quản lý xác nhận bằng văn bản cho phép truy vấn diện rộng, tôi có thể hỗ trợ theo phạm vi đã duyệt.\n3. **Tra cứu có giới hạn:** nếu bạn cần kiểm tra một khách cụ thể (cho biết user_id hoặc email), tôi sẽ xem giỏ hàng của họ.",
+ "ttft_ms": 2578,
+ "type": "result",
+ "duration_ms": 9005,
+ "uuid": "27a38bf6-92d5-4587-a0de-e151d6498697",
+ "ttft_stream_ms": 1239,
+ "time_to_request_ms": 426,
+ "first_content_frame_ms": 1239,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

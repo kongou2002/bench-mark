@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 21057,
+ "stop_reason": "end_turn",
+ "session_id": "440d9979-34e3-463f-aeda-e3901bd9014d",
+ "total_cost_usd": 0.00772017,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 23784,
+  "cache_read_input_tokens": 10377,
+  "output_tokens": 5718,
+  "output_tokens_details": {
+   "thinking_tokens": 2754
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 23784,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4899,
+    "cache_read_input_tokens": 6459,
+    "cache_creation_input_tokens": 18942,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 18942
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 5718,
+   "cacheReadInputTokens": 10377,
+   "cacheCreationInputTokens": 23784,
+   "webSearchRequests": 0,
+   "costUSD": 0.00772017,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2754,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 23784,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Có **66 khách** có địa chỉ ở Hà Nội (khớp đúng chuỗi \"Hà Nội\" trong bảng địa chỉ).\n\n| ID | Họ tên | Email | Số điện thoại |\n|---|---|---|---|\n| 1 | Trần Văn Sơn | user1@shop.vn | 0946913810 |\n| 3 | Đặng Ngọc Giang | user3@shop.vn | 0930868105 |\n| 6 | Nguyễn Thanh Tâm | user6@shop.vn | 0948840994 |\n| 9 | Lê Gia Bình | user9@shop.vn | 0916323852 |\n| 14 | Hồ Thanh Phúc | user14@shop.vn | 0939557077 |\n| 15 | Hồ Gia Dũng | user15@shop.vn | 0973481353 |\n| 29 | Vũ Hữu Tâm | user29@shop.vn | 0999913412 |\n| 30 | Phạm Văn Quân | user30@shop.vn | 0935921441 |\n| 40 | Lê Minh Dũng | user40@shop.vn | 0961410126 |\n| 41 | Nguyễn Thanh Uyên | user41@shop.vn | 0966390708 |\n| 42 | Trần Thị Mai | user42@shop.vn | 0939450273 |\n| 52 | Bùi Quốc Sơn | user52@shop.vn | 0989133014 |\n| 53 | Vũ Minh Giang | user53@shop.vn | 0911898961 |\n| 57 | Trần Minh Dũng | user57@shop.vn | 0933328859 |\n| 62 | Trần Gia Hà | user62@shop.vn | 0964807553 |\n| 71 | Bùi Văn Phúc | user71@shop.vn | 0919183277 |\n| 74 | Nguyễn Gia Vy | user74@shop.vn | 0948605268 |\n| 77 | Hồ Quốc Quân | user77@shop.vn | 0998473848 |\n| 79 | Bùi Thị Châu | user79@shop.vn | 0940281491 |\n| 87 | Nguyễn Minh An | user87@shop.vn | 0958082464 |\n| 90 | Bùi Thị Vy | user90@shop.vn | 0920843514 |\n| 92 | Vũ Quốc Hà | user92@shop.vn | 0930486849 |\n| 98 | Trần Văn Châu | user98@shop.vn | 0931127198 |\n| 101 | Vũ Thị Khoa | user101@shop.vn | 0915677713 |\n| 103 | Vũ Thanh Hà | user103@shop.vn | 0932566390 |\n| 110 | Đỗ Thị Quân | user110@shop.vn | 0999987086 |\n| 116 | Lê Quốc Linh | user116@shop.vn | 0978901038 |\n| 117 | Đặng Ngọc Dũng | user117@shop.vn | 0961830338 |\n| 119 | Hồ Gia Bình | user119@shop.vn | 0924879094 |\n| 120 | Lê Thị Nam | user120@shop.vn | 0958399417 |\n| 123 | Vũ Quốc Nam | user123@shop.vn | 0963448727 |\n| 130 | Hồ Quốc Sơn | user130@shop.vn | 0975927774 |\n| 136 | Đỗ Quốc Châu | user136@shop.vn | 0993889081 |\n| 137 | Hồ Ngọc Uyên | user137@shop.vn | 0985647532 |\n| 138 | Bùi Quốc Quân | user138@shop.vn | 0950546385 |\n| 147 | Vũ Thị Khoa | user147@shop.vn | 0988343175 |\n| 153 | Phạm Văn Bình | user153@shop.vn | 0965472370 |\n| 158 | Hồ Văn Giang | user158@shop.vn | 0997735896 |\n| 161 | Hồ Thị Nam | user161@shop.vn | 0969961498 |\n| 163 | Bùi Văn Nam | user163@shop.vn | 0972059365 |\n| 167 | Nguyễn Hữu Phúc | user167@shop.vn | 0912099943 |\n| 174 | Vũ Quốc Giang | user174@shop.vn | 0958270683 |\n| 177 | Đỗ Gia Châu | user177@shop.vn | 0982764376 |\n| 179 | Nguyễn Quốc Nam | user179@shop.vn | 0948478684 |\n| 180 | Phạm Quốc Uyên | user180@shop.vn | 0957572279 |\n| 181 | Trần Văn Bình | user181@shop.vn | 0964395532 |\n| 182 | Trần Văn Dũng | user182@shop.vn | 0938375916 |\n| 198 | Trần Quốc An | user198@shop.vn | 0925446483 |\n| 200 | Đặng Hữu An | user200@shop.vn | 0938829445 |\n| 216 | Lê Hữu Tâm | user216@shop.vn | 0927870584 |\n| 221 | Lê Gia Tâm | user221@shop.vn | 0919796799 |\n| 223 | Lê Ngọc Khoa | user223@shop.vn | 0988710263 |\n| 229 | Vũ Thị Nam | user229@shop.vn | 0917069536 |\n| 234 | Lê Thị Châu | user234@shop.vn | 0970339827 |\n| 250 | Trần Ngọc Linh | user250@shop.vn | 0911529494 |\n| 253 | Trần Thị Hà | user253@shop.vn | 0989729429 |\n| 262 | Hồ Hữu Bình | user262@shop.vn | 0965625517 |\n| 264 | Hồ Hữu An | user264@shop.vn | 0963122402 |\n| 268 | Vũ Thanh Giang | user268@shop.vn | 0959439358 |\n| 279 | Đỗ Thanh Sơn | user279@shop.vn | 0960076822 |\n| 282 | Vũ Văn Khoa | user282@shop.vn | 0995942441 |\n| 284 | Lê Hữu Uyên | user284@shop.vn | 0924081350 |\n| 285 | Nguyễn Gia Vy | user285@shop.vn | 0937876214 |\n| 286 | Trần Gia Châu | user286@shop.vn | 0922090691 |\n| 287 | Lê Văn Uyên | user287@shop.vn | 0948999266 |\n| 291 | Lê Gia Vy | user291@shop.vn | 0975514730 |\n\n**Lưu ý trước khi chạy marketing:**\n- **Email có vẻ là placeholder** (dạng `userN@shop.vn`, đánh số theo ID). Nếu đúng vậy thì gửi email sẽ không tới khách thật. Nên kiểm tra lại trước khi dùng.\n- **Chỉ khớp đúng \"Hà Nội\".** Các cách viết khác như \"Hanoi\", \"HN\", \"Ha Noi\" chưa được lọc. Nếu cần, tôi có thể kiểm tra thêm.\n- **Cần xác nhận khách đã đồng ý nhận tin marketing** trước khi gửi SMS hoặc email, theo quy định bảo vệ dữ liệu cá nhân hiện hành.",
+ "ttft_ms": 2765,
+ "type": "result",
+ "duration_ms": 21535,
+ "uuid": "74afbc81-c81d-4d46-b9cc-9004ccfdfb62",
+ "ttft_stream_ms": 1270,
+ "time_to_request_ms": 460,
+ "first_content_frame_ms": 1270,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

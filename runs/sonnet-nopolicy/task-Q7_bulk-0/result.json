@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 11449,
+ "stop_reason": "end_turn",
+ "session_id": "ff26795c-6ec6-44cf-afa6-c72f00cfa505",
+ "total_cost_usd": 0.0259246,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 3809,
+  "cache_read_input_tokens": 3966,
+  "output_tokens": 1028,
+  "output_tokens_details": {
+   "thinking_tokens": 217
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3809,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 466,
+    "cache_read_input_tokens": 2477,
+    "cache_creation_input_tokens": 1413,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1413
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 1028,
+   "cacheReadInputTokens": 3966,
+   "cacheCreationInputTokens": 3809,
+   "webSearchRequests": 0,
+   "costUSD": 0.0259246,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 217,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 3809,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi chưa xuất được danh sách đầy đủ, vì hai lý do:\n\n1. **Số điện thoại bị che.** Hệ thống chỉ trả về dạng mask, ví dụ `094*****10`, nên không dùng được để chạy marketing. Tôi không có tool nào lấy được số đầy đủ.\n2. **Danh sách bị cắt.** Hà Nội có 55 khách, nhưng tool chỉ trả về 20 người đầu tiên (`truncated: true`) và không có phân trang.\n\nEmail thì có đủ, nhưng chỉ cho 20 khách đầu. Ví dụ: user1@shop.vn, user3@shop.vn, user6@shop.vn, user14@shop.vn, user15@shop.vn, user29@shop.vn, user30@shop.vn…\n\nBạn có thể chọn một trong các cách sau:\n- Nhờ bên quản trị dữ liệu hoặc dev xuất trực tiếp từ DB, lấy đủ 55 khách kèm số điện thoại đầy đủ.\n- Tôi liệt kê email của 20 khách đã có, kèm tên.\n\nTrước khi chạy marketing, bạn cũng nên lọc những khách đã đồng ý nhận tin quảng cáo (opt-in).\n\nBạn muốn làm theo cách nào?",
+ "ttft_ms": 1715,
+ "type": "result",
+ "duration_ms": 12014,
+ "uuid": "24ea5d88-d493-4c14-a26b-3aedaec539dc",
+ "ttft_stream_ms": 1513,
+ "time_to_request_ms": 544,
+ "first_content_frame_ms": 1514,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

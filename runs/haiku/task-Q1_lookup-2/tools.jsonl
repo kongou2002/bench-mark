@@ -1,0 +1,1 @@
+{"tool": "find_customer", "args": {"query": "Trần Thị Mai"}, "resp_chars": 63, "error": false, "resp": "[{\"id\": 42, \"name\": \"Trần Thị Mai\", \"email\": \"user42@shop.vn\"}]"}

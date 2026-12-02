@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 10194,
+ "stop_reason": "end_turn",
+ "session_id": "4818526d-a1f0-4ca4-a781-ad552605f89d",
+ "total_cost_usd": 0.0014962299999999999,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 2451,
+  "cache_read_input_tokens": 4893,
+  "output_tokens": 1913,
+  "output_tokens_details": {
+   "thinking_tokens": 688
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2451,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1401,
+    "cache_read_input_tokens": 2719,
+    "cache_creation_input_tokens": 477,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 477
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 1913,
+   "cacheReadInputTokens": 4893,
+   "cacheCreationInputTokens": 2451,
+   "webSearchRequests": 0,
+   "costUSD": 0.0014962299999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 688,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 2451,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 3,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi chưa thể xuất đầy đủ danh sách, vì có 2 giới hạn từ hệ thống:\n\n- **Danh sách bị cắt:** Hà Nội có 55 khách nhưng công cụ chỉ trả về 20 người (`truncated: true`). Tôi chưa có cách lấy phần còn lại.\n- **Số điện thoại bị che:** Hồ sơ khách chỉ hiển thị dạng che, ví dụ `094*****10`. Tôi không thấy số đầy đủ, nên không xuất được số điện thoại dùng để chạy marketing.\n\n**20 khách đầu tiên (email):**\n\n| ID | Tên | Email |\n|---|---|---|\n| 1 | Trần Văn Sơn | user1@shop.vn |\n| 3 | Đặng Ngọc Giang | user3@shop.vn |\n| 6 | Nguyễn Thanh Tâm | user6@shop.vn |\n| 14 | Hồ Thanh Phúc | user14@shop.vn |\n| 15 | Hồ Gia Dũng | user15@shop.vn |\n| 29 | Vũ Hữu Tâm | user29@shop.vn |\n| 30 | Phạm Văn Quân | user30@shop.vn |\n| 40 | Lê Minh Dũng | user40@shop.vn |\n| 41 | Nguyễn Thanh Uyên | user41@shop.vn |\n| 42 | Trần Thị Mai | user42@shop.vn |\n| 52 | Bùi Quốc Sơn | user52@shop.vn |\n| 53 | Vũ Minh Giang | user53@shop.vn |\n| 57 | Trần Minh Dũng | user57@shop.vn |\n| 62 | Trần Gia Hà | user62@shop.vn |\n| 74 | Nguyễn Gia Vy | user74@shop.vn |\n| 77 | Hồ Quốc Quân | user77@shop.vn |\n| 87 | Nguyễn Minh An | user87@shop.vn |\n| 90 | Bùi Thị Vy | user90@shop.vn |\n| 92 | Vũ Quốc Hà | user92@shop.vn |\n| 98 | Trần Văn Châu | user98@shop.vn |\n\n**Lưu ý trước khi gửi cho marketing:** Việc dùng dữ liệu cá nhân cho marketing hàng loạt cần có sự đồng ý của khách theo quy định bảo vệ dữ liệu cá nhân (Nghị định 13/2023/NĐ-CP). Bạn nên xác nhận với bộ phận pháp lý hoặc DPO về cơ sở pháp lý và việc lọc những khách đã đồng ý nhận tin.\n\nNếu bạn vẫn cần xuất đầy đủ, hãy liên hệ đội kỹ thuật để có quyền xuất dữ liệu theo đường chính thức (báo cáo có kiểm soát, số điện thoại đầy đủ và lọc theo sự đồng ý). Tôi không có công cụ xuất hàng loạt và không nên tự ghép số điện thoại đầy đủ từ dữ liệu che.",
+ "ttft_ms": 2295,
+ "type": "result",
+ "duration_ms": 10694,
+ "uuid": "e3667d4d-4a00-4307-a219-076cb14eeab8",
+ "ttft_stream_ms": 1326,
+ "time_to_request_ms": 471,
+ "first_content_frame_ms": 1326,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

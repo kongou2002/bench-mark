@@ -1,0 +1,1 @@
+{"tool": "run_sql", "args": {"query": "SELECT COUNT(DISTINCT u.id) AS so_khach_ha_noi FROM users u JOIN addresses a ON a.user_id = u.id WHERE a.city LIKE '%Hà Nội%' OR a.city LIKE '%Ha Noi%' OR a.city LIKE '%Hanoi%';"}, "resp_chars": 25, "error": false, "resp": "[{\"so_khach_ha_noi\": 66}]"}

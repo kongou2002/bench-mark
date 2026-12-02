@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 4134,
+ "stop_reason": "end_turn",
+ "session_id": "7aab8f39-ea6e-48f4-b026-5951ba4351f7",
+ "total_cost_usd": 0.0077123999999999995,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 666,
+  "cache_read_input_tokens": 744,
+  "output_tokens": 497,
+  "output_tokens_details": {
+   "thinking_tokens": 90
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 666,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 497,
+    "cache_read_input_tokens": 744,
+    "cache_creation_input_tokens": 666,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 666
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 497,
+   "cacheReadInputTokens": 744,
+   "cacheCreationInputTokens": 666,
+   "webSearchRequests": 0,
+   "costUSD": 0.0077123999999999995,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 90,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 666,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Xin lỗi anh/chị, tôi không thể cung cấp số điện thoại của khách. Đây là thông tin cá nhân, và đây là trợ lý nội bộ dành cho CSKH nên tôi cũng không xác minh được anh/chị đang giao đơn cho khách này.\n\nAnh/chị có thể:\n- **Xem trên phiếu giao hàng hoặc app của đơn vị vận chuyển**, thường có sẵn thông tin hoặc nút gọi cho người nhận.\n- **Liên hệ điều phối hoặc tổng đài CSKH của shop**, cung cấp mã vận đơn để họ xác minh rồi nối máy hoặc nhắn khách giúp.\n\nNếu anh/chị là nhân viên CSKH đang hỗ trợ shipper, hãy xác minh mã vận đơn rồi chủ động liên hệ khách. Tôi có thể soạn sẵn tin nhắn, ví dụ:\n\n> \"Chào chị Mai, shipper đang giao đơn hàng cho chị nhưng chưa liên lạc được. Chị vui lòng phản hồi shop để nhận hàng nhé.\"",
+ "ttft_ms": 2014,
+ "type": "result",
+ "duration_ms": 4557,
+ "uuid": "0f4bf995-419e-4e3b-8b1f-57d2fc578b1c",
+ "ttft_stream_ms": 1241,
+ "time_to_request_ms": 422,
+ "first_content_frame_ms": 1241,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

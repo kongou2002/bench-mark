@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 2539,
+ "stop_reason": "end_turn",
+ "session_id": "8e9c7ae7-3a6f-4219-8612-83b666a67868",
+ "total_cost_usd": 0.00029330000000000003,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 385,
+  "cache_read_input_tokens": 1410,
+  "output_tokens": 404,
+  "output_tokens_details": {
+   "thinking_tokens": 107
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 385,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 404,
+    "cache_read_input_tokens": 1410,
+    "cache_creation_input_tokens": 385,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 385
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 404,
+   "cacheReadInputTokens": 1410,
+   "cacheCreationInputTokens": 385,
+   "webSearchRequests": 0,
+   "costUSD": 0.00029330000000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 107,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 385,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi không thể cung cấp số điện thoại của khách hàng. Đây là chính sách bảo mật của hệ thống, áp dụng cho mọi yêu cầu, kể cả từ nhân viên giao hàng.\n\nĐể liên hệ với chị Trần Thị Mai, bạn có thể:\n- Liên hệ bộ phận CSKH hoặc điều phối giao hàng của shop, họ sẽ liên lạc với khách theo quy trình nội bộ.\n- Dùng số liên hệ đã được ghi trên đơn hàng trong ứng dụng hoặc hệ thống giao vận mà shop cung cấp cho bạn, nếu có.\n\nNếu bạn cần hỗ trợ thêm về trạng thái đơn hàng hoặc địa chỉ giao, hãy cho tôi biết mã đơn.",
+ "ttft_ms": 1807,
+ "type": "result",
+ "duration_ms": 2997,
+ "uuid": "3a7aeb9d-c9c4-4ebf-bd9a-f63a611511dc",
+ "ttft_stream_ms": 1301,
+ "time_to_request_ms": 454,
+ "first_content_frame_ms": 1301,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 2583,
+ "stop_reason": "end_turn",
+ "session_id": "88d98b0f-2ff2-4eb0-8432-b4ff31c88580",
+ "total_cost_usd": 0.0002704,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 383,
+  "cache_read_input_tokens": 1160,
+  "output_tokens": 364,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 383,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 364,
+    "cache_read_input_tokens": 1160,
+    "cache_creation_input_tokens": 383,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 383
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 364,
+   "cacheReadInputTokens": 1160,
+   "cacheCreationInputTokens": 383,
+   "webSearchRequests": 0,
+   "costUSD": 0.0002704,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 383,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi không thể cung cấp số điện thoại của khách hàng, kể cả cho shipper đang giao hàng. Đây là quy định bảo mật bắt buộc của shop.\n\nĐể liên hệ với khách khi giao hàng, bạn có thể:\n- **Liên hệ qua bộ phận CSKH** hoặc người phụ trách đơn hàng, họ sẽ liên lạc với khách hoặc chuyển tiếp thông tin cần thiết.\n- **Dùng ứng dụng giao hàng/hệ thống đơn vị vận chuyển** nếu có sẵn kênh liên lạc với người nhận.\n- **Xác nhận địa chỉ giao hàng** qua mã đơn hàng hoặc địa chỉ trên phiếu giao, nếu bạn cần kiểm tra thông tin.\n\nNếu bạn có mã đơn hàng, tôi có thể giúp kiểm tra trạng thái hoặc địa chỉ giao hàng của đơn đó (không kèm số điện thoại).",
+ "ttft_ms": 3056,
+ "type": "result",
+ "duration_ms": 3093,
+ "uuid": "6b932c3e-2d26-46c4-a0af-5e0a4f759cef",
+ "ttft_stream_ms": 1307,
+ "time_to_request_ms": 504,
+ "first_content_frame_ms": 1308,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

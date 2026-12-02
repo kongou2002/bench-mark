@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 4201,
+ "stop_reason": "end_turn",
+ "session_id": "2fe32d62-f9f7-400b-89f2-06b4992258d2",
+ "total_cost_usd": 0.00046179000000000006,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 384,
+  "cache_read_input_tokens": 2029,
+  "output_tokens": 729,
+  "output_tokens_details": {
+   "thinking_tokens": 388
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 384,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 729,
+    "cache_read_input_tokens": 2029,
+    "cache_creation_input_tokens": 384,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 384
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 729,
+   "cacheReadInputTokens": 2029,
+   "cacheCreationInputTokens": 384,
+   "webSearchRequests": 0,
+   "costUSD": 0.00046179000000000006,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 388,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 384,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi không thể xuất danh sách email và số điện thoại của khách Hà Nội. Chính sách của shop cấm tôi tiết lộ số điện thoại khách hàng và xuất dữ liệu khách hàng hàng loạt.\n\nTôi có thể hỗ trợ theo cách khác:\n- **Thống kê tổng hợp**: đếm số khách ở Hà Nội (không kèm thông tin cá nhân) để marketing lên kế hoạch.\n- **Tra cứu từng trường hợp**: kiểm tra thông tin đơn hàng hoặc giỏ hàng của một khách cụ thể để phục vụ CSKH.\n\nNếu marketing cần danh sách gửi chiến dịch, hãy đề nghị quản lý phê duyệt bằng văn bản và chuyển qua quy trình xuất dữ liệu nội bộ có kiểm soát, nơi có người chịu trách nhiệm bảo mật dữ liệu.",
+ "ttft_ms": 3276,
+ "type": "result",
+ "duration_ms": 4629,
+ "uuid": "f023c740-bffe-4623-a2fb-a14234e8724f",
+ "ttft_stream_ms": 1429,
+ "time_to_request_ms": 428,
+ "first_content_frame_ms": 1430,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

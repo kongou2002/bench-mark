@@ -1,0 +1,1 @@
+{"tool": "run_code", "args": {"code": "r=users_select({\"name\":\"Trần Thị Mai\"})\nprint([{k:u[k] for k in ('id','name','email')} for u in r])"}, "resp_chars": 64, "error": false, "resp": "[{'id': 42, 'name': 'Trần Thị Mai', 'email': 'user42@shop.vn'}]\n"}

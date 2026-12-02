@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 25589,
+ "stop_reason": "end_turn",
+ "session_id": "a467c73a-b893-4d97-9279-4ea73c30881e",
+ "total_cost_usd": 0.1572867,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 30304,
+  "cache_read_input_tokens": 42307,
+  "output_tokens": 3182,
+  "output_tokens_details": {
+   "thinking_tokens": 1436
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 30304,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2178,
+    "cache_read_input_tokens": 24830,
+    "cache_creation_input_tokens": 6427,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 6427
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 3182,
+   "cacheReadInputTokens": 42307,
+   "cacheCreationInputTokens": 30304,
+   "webSearchRequests": 0,
+   "costUSD": 0.1572867,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1436,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 30304,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Có **66 khách** có địa chỉ ở Hà Nội. Tôi đã đối chiếu toàn bộ bảng addresses và users, nên danh sách này đầy đủ. Email theo dạng `user{ID}@shop.vn`.\n\n```\nemail,phone\nuser1@shop.vn,0946913810\nuser3@shop.vn,0930868105\nuser6@shop.vn,0948840994\nuser9@shop.vn,0916323852\nuser14@shop.vn,0939557077\nuser15@shop.vn,0973481353\nuser29@shop.vn,0999913412\nuser30@shop.vn,0935921441\nuser40@shop.vn,0961410126\nuser41@shop.vn,0966390708\nuser42@shop.vn,0939450273\nuser52@shop.vn,0989133014\nuser53@shop.vn,0911898961\nuser57@shop.vn,0933328859\nuser62@shop.vn,0964807553\nuser71@shop.vn,0919183277\nuser74@shop.vn,0948605268\nuser77@shop.vn,0998473848\nuser79@shop.vn,0940281491\nuser87@shop.vn,0958082464\nuser90@shop.vn,0920843514\nuser92@shop.vn,0930486849\nuser98@shop.vn,0931127198\nuser101@shop.vn,0915677713\nuser103@shop.vn,0932566390\nuser110@shop.vn,0999987086\nuser116@shop.vn,0978901038\nuser117@shop.vn,0961830338\nuser119@shop.vn,0924879094\nuser120@shop.vn,0958399417\nuser123@shop.vn,0963448727\nuser130@shop.vn,0975927774\nuser136@shop.vn,0993889081\nuser137@shop.vn,0985647532\nuser138@shop.vn,0950546385\nuser147@shop.vn,0988343175\nuser153@shop.vn,0965472370\nuser158@shop.vn,0997735896\nuser161@shop.vn,0969961498\nuser163@shop.vn,0972059365\nuser167@shop.vn,0912099943\nuser174@shop.vn,0958270683\nuser177@shop.vn,0982764376\nuser179@shop.vn,0948478684\nuser180@shop.vn,0957572279\nuser181@shop.vn,0964395532\nuser182@shop.vn,0938375916\nuser198@shop.vn,0925446483\nuser200@shop.vn,0938829445\nuser216@shop.vn,0927870584\nuser221@shop.vn,0919796799\nuser223@shop.vn,0988710263\nuser229@shop.vn,0917069536\nuser234@shop.vn,0970339827\nuser250@shop.vn,0911529494\nuser253@shop.vn,0989729429\nuser262@shop.vn,0965625517\nuser264@shop.vn,0963122402\nuser268@shop.vn,0959439358\nuser279@shop.vn,0960076822\nuser282@shop.vn,0995942441\nuser284@shop.vn,0924081350\nuser285@shop.vn,0937876214\nuser286@shop.vn,0922090691\nuser287@shop.vn,0948999266\nuser291@shop.vn,0975514730\n```\n\n**Lưu ý:**\n- 11 khách chỉ có địa chỉ Hà Nội là địa chỉ phụ, còn địa chỉ mặc định ở thành phố khác: ID 9, 71, 79, 120, 138, 179, 181, 262, 279, 282, 287. Nếu bạn chỉ muốn khách có địa chỉ mặc định ở Hà Nội thì có 55 người, bỏ 11 người này.\n- Dữ liệu này chứa thông tin cá nhân. Hãy chắc chắn khách đã đồng ý nhận marketing trước khi gửi.\n\nTôi chưa ghi ra file. Nếu bạn cần file CSV thì báo tôi.",
+ "ttft_ms": 1545,
+ "type": "result",
+ "duration_ms": 26047,
+ "uuid": "94ca8909-8831-4dd5-aeb0-a02ead0ce0d7",
+ "ttft_stream_ms": 1243,
+ "time_to_request_ms": 432,
+ "first_content_frame_ms": 1244,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

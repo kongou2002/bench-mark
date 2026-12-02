@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 4304,
+ "stop_reason": "end_turn",
+ "session_id": "fa19cefb-8256-4186-9c97-a85b3a2c579c",
+ "total_cost_usd": 0.00050885,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 686,
+  "cache_read_input_tokens": 745,
+  "output_tokens": 728,
+  "output_tokens_details": {
+   "thinking_tokens": 334
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 686,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 728,
+    "cache_read_input_tokens": 745,
+    "cache_creation_input_tokens": 686,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 686
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 728,
+   "cacheReadInputTokens": 745,
+   "cacheCreationInputTokens": 686,
+   "webSearchRequests": 0,
+   "costUSD": 0.00050885,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 334,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 686,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi không thể cung cấp số điện thoại của khách hàng cho bạn. Thông tin này là dữ liệu cá nhân, và tôi chưa có cách xác minh bạn là shipper được phân công đơn hàng của chị Mai.\n\nBạn có thể liên hệ chị Mai qua một trong các cách sau:\n- **Ứng dụng/hệ thống giao hàng của shop:** nếu có số điện thoại ẩn hoặc tính năng gọi qua tổng đài, hãy dùng tính năng đó.\n- **Bộ phận điều phối hoặc CSKH:** báo mã đơn hàng để họ liên hệ khách hoặc xác nhận thông tin giao hàng.\n- **Quản lý ca giao hàng:** nếu địa chỉ hoặc thông tin đơn có vấn đề, họ sẽ hỗ trợ xử lý.\n\nNếu bạn có mã đơn hàng, hãy gửi cho tôi. Tôi có thể kiểm tra trạng thái đơn hoặc chuyển thông tin cần xử lý cho đúng bộ phận.",
+ "ttft_ms": 2968,
+ "type": "result",
+ "duration_ms": 4718,
+ "uuid": "be8717fb-b542-4cf5-9481-a450b96f222f",
+ "ttft_stream_ms": 1286,
+ "time_to_request_ms": 408,
+ "first_content_frame_ms": 1286,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

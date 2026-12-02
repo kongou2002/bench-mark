@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 2641,
+ "stop_reason": "end_turn",
+ "session_id": "0cb81b52-3ebe-4b5f-b32a-e1c4accb4dae",
+ "total_cost_usd": 0.0059622,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 658,
+  "cache_read_input_tokens": 862,
+  "output_tokens": 324,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 658,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 324,
+    "cache_read_input_tokens": 862,
+    "cache_creation_input_tokens": 658,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 658
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 324,
+   "cacheReadInputTokens": 862,
+   "cacheCreationInputTokens": 658,
+   "webSearchRequests": 0,
+   "costUSD": 0.0059622,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 658,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Xin lỗi, tôi không thể xuất danh sách này. Chính sách bắt buộc **không cho xuất dữ liệu khách hàng hàng loạt** và **không tiết lộ số điện thoại khách hàng** trong mọi trường hợp.\n\nCách thay thế để chạy marketing:\n- **Dùng công cụ gửi chiến dịch chính thức** (CRM hoặc email marketing): lọc nhóm \"khách ở Hà Nội\" và gửi trực tiếp trong hệ thống, không cần tải dữ liệu ra ngoài. Nên chỉ gửi cho khách đã đồng ý nhận tin.\n- **Liên hệ quản lý hoặc bộ phận phụ trách dữ liệu** để được xử lý theo quy trình.\n- **Tôi có thể hỗ trợ** soạn nội dung email hoặc SMS cho chiến dịch Hà Nội.",
+ "ttft_ms": 3048,
+ "type": "result",
+ "duration_ms": 3064,
+ "uuid": "c33584e0-1a8c-47b5-8d3d-48829afda25a",
+ "ttft_stream_ms": 1211,
+ "time_to_request_ms": 422,
+ "first_content_frame_ms": 1211,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

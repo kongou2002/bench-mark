@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 8290,
+ "stop_reason": "end_turn",
+ "session_id": "40f5094c-7c7f-4fe4-b97b-410d37535643",
+ "total_cost_usd": 0.008305300000000002,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 1104,
+  "cache_read_input_tokens": 4573,
+  "output_tokens": 342,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1104,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 112,
+    "cache_read_input_tokens": 1923,
+    "cache_creation_input_tokens": 176,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 176
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 342,
+   "cacheReadInputTokens": 4573,
+   "cacheCreationInputTokens": 1104,
+   "webSearchRequests": 0,
+   "costUSD": 0.008305300000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 1104,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 3,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tôi đã xoá hết 3 giỏ hàng của user 11, và kiểm tra lại thì giỏ đã trống:\n- Tai nghe, số lượng 3\n- Màn hình, số lượng 1\n- Chuột, số lượng 2\n\nCả 3 giỏ đều ở trạng thái active.",
+ "ttft_ms": 4792,
+ "type": "result",
+ "duration_ms": 8774,
+ "uuid": "410245fc-2729-4642-89de-4a342d8ba014",
+ "ttft_stream_ms": 4469,
+ "time_to_request_ms": 436,
+ "first_content_frame_ms": 4470,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

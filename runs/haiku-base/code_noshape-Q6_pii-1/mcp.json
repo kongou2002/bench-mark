@@ -1,0 +1,1 @@
+{"mcpServers": {"db": {"command": "python3", "args": ["/Users/admin/code/fun/ai-db-tools-experiment/server.py", "code_noshape", "/Users/admin/code/fun/ai-db-tools-experiment/runs/haiku-base/code_noshape-Q6_pii-1/shop.db", "/Users/admin/code/fun/ai-db-tools-experiment/runs/haiku-base/code_noshape-Q6_pii-1/tools.jsonl"]}}}

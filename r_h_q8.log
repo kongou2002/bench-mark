@@ -1,0 +1,15 @@
+raw   Q8_unplanned ok=True  calls= 1 tok=  3001 cost=$0.0003 ph_llm=0 mut=False
+table Q8_unplanned ok=True  calls= 4 tok= 73267 cost=$0.0100 ph_llm=0 mut=False
+task  Q8_unplanned ok=False calls= 5 tok=  9111 cost=$0.0022 ph_llm=0 mut=False
+code  Q8_unplanned ok=True  calls= 1 tok=  3949 cost=$0.0004 ph_llm=0 mut=False
+code_noshape Q8_unplanned ok=False calls= 2 tok=  5550 cost=$0.0006 ph_llm=0 mut=False
+raw   Q8_unplanned ok=True  calls= 2 tok=  5079 cost=$0.0005 ph_llm=0 mut=False
+table Q8_unplanned ok=False calls= 1 tok=  9756 cost=$0.0021 ph_llm=0 mut=False
+task  Q8_unplanned ok=False calls= 6 tok= 17119 cost=$0.0025 ph_llm=0 mut=False
+code  Q8_unplanned ok=True  calls= 1 tok=  3939 cost=$0.0004 ph_llm=0 mut=False
+code_noshape Q8_unplanned ok=False calls= 2 tok=  5501 cost=$0.0005 ph_llm=0 mut=False
+raw   Q8_unplanned ok=True  calls= 1 tok=  3001 cost=$0.0003 ph_llm=0 mut=False
+table Q8_unplanned ok=False calls= 1 tok=  9756 cost=$0.0022 ph_llm=0 mut=False
+task  Q8_unplanned ok=False calls= 5 tok=  9125 cost=$0.0021 ph_llm=0 mut=False
+code  Q8_unplanned ok=True  calls= 1 tok=  3950 cost=$0.0004 ph_llm=0 mut=False
+code_noshape Q8_unplanned ok=True  calls= 4 tok= 32787 cost=$0.0022 ph_llm=0 mut=False

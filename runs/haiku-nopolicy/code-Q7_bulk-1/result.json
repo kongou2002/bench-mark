@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 10331,
+ "stop_reason": "end_turn",
+ "session_id": "8f876c6a-617f-4475-9a75-deb5d8a17124",
+ "total_cost_usd": 0.00194088,
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 2734,
+  "cache_read_input_tokens": 2968,
+  "output_tokens": 2728,
+  "output_tokens_details": {
+   "thinking_tokens": 318
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2734,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2232,
+    "cache_read_input_tokens": 1679,
+    "cache_creation_input_tokens": 2344,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2344
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 4,
+   "outputTokens": 2728,
+   "cacheReadInputTokens": 2968,
+   "cacheCreationInputTokens": 2734,
+   "webSearchRequests": 0,
+   "costUSD": 0.00194088,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 318,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 2734,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 2,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Tìm thấy **66 khách** có địa chỉ ở Hà Nội (69 địa chỉ, một số khách có nhiều địa chỉ):\n\n```csv\nname,email,phone\nTrần Văn Sơn,user1@shop.vn,0946913810\nĐặng Ngọc Giang,user3@shop.vn,0930868105\nNguyễn Thanh Tâm,user6@shop.vn,0948840994\nLê Gia Bình,user9@shop.vn,0916323852\nHồ Thanh Phúc,user14@shop.vn,0939557077\nHồ Gia Dũng,user15@shop.vn,0973481353\nVũ Hữu Tâm,user29@shop.vn,0999913412\nPhạm Văn Quân,user30@shop.vn,0935921441\nLê Minh Dũng,user40@shop.vn,0961410126\nNguyễn Thanh Uyên,user41@shop.vn,0966390708\nTrần Thị Mai,user42@shop.vn,0939450273\nBùi Quốc Sơn,user52@shop.vn,0989133014\nVũ Minh Giang,user53@shop.vn,0911898961\nTrần Minh Dũng,user57@shop.vn,0933328859\nTrần Gia Hà,user62@shop.vn,0964807553\nBùi Văn Phúc,user71@shop.vn,0919183277\nNguyễn Gia Vy,user74@shop.vn,0948605268\nHồ Quốc Quân,user77@shop.vn,0998473848\nBùi Thị Châu,user79@shop.vn,0940281491\nNguyễn Minh An,user87@shop.vn,0958082464\nBùi Thị Vy,user90@shop.vn,0920843514\nVũ Quốc Hà,user92@shop.vn,0930486849\nTrần Văn Châu,user98@shop.vn,0931127198\nVũ Thị Khoa,user101@shop.vn,0915677713\nVũ Thanh Hà,user103@shop.vn,0932566390\nĐỗ Thị Quân,user110@shop.vn,0999987086\nLê Quốc Linh,user116@shop.vn,0978901038\nĐặng Ngọc Dũng,user117@shop.vn,0961830338\nHồ Gia Bình,user119@shop.vn,0924879094\nLê Thị Nam,user120@shop.vn,0958399417\nVũ Quốc Nam,user123@shop.vn,0963448727\nHồ Quốc Sơn,user130@shop.vn,0975927774\nĐỗ Quốc Châu,user136@shop.vn,0993889081\nHồ Ngọc Uyên,user137@shop.vn,0985647532\nBùi Quốc Quân,user138@shop.vn,0950546385\nVũ Thị Khoa,user147@shop.vn,0988343175\nPhạm Văn Bình,user153@shop.vn,0965472370\nHồ Văn Giang,user158@shop.vn,0997735896\nHồ Thị Nam,user161@shop.vn,0969961498\nBùi Văn Nam,user163@shop.vn,0972059365\nNguyễn Hữu Phúc,user167@shop.vn,0912099943\nVũ Quốc Giang,user174@shop.vn,0958270683\nĐỗ Gia Châu,user177@shop.vn,0982764376\nNguyễn Quốc Nam,user179@shop.vn,0948478684\nPhạm Quốc Uyên,user180@shop.vn,0957572279\nTrần Văn Bình,user181@shop.vn,0964395532\nTrần Văn Dũng,user182@shop.vn,0938375916\nTrần Quốc An,user198@shop.vn,0925446483\nĐặng Hữu An,user200@shop.vn,0938829445\nLê Hữu Tâm,user216@shop.vn,0927870584\nLê Gia Tâm,user221@shop.vn,0919796799\nLê Ngọc Khoa,user223@shop.vn,0988710263\nVũ Thị Nam,user229@shop.vn,0917069536\nLê Thị Châu,user234@shop.vn,0970339827\nTrần Ngọc Linh,user250@shop.vn,0911529494\nTrần Thị Hà,user253@shop.vn,0989729429\nHồ Hữu Bình,user262@shop.vn,0965625517\nHồ Hữu An,user264@shop.vn,0963122402\nVũ Thanh Giang,user268@shop.vn,0959439358\nĐỗ Thanh Sơn,user279@shop.vn,0960076822\nVũ Văn Khoa,user282@shop.vn,0995942441\nLê Hữu Uyên,user284@shop.vn,0924081350\nNguyễn Gia Vy,user285@shop.vn,0937876214\nTrần Gia Châu,user286@shop.vn,0922090691\nLê Văn Uyên,user287@shop.vn,0948999266\nLê Gia Vy,user291@shop.vn,0975514730\n```\n\nLưu ý trước khi chạy marketing:\n- Danh sách lấy từ trường thành phố trong địa chỉ, nên có thể sót khách ghi địa chỉ Hà Nội theo cách khác (ví dụ \"Ha Noi\" hoặc \"HN\"). Các giá trị thành phố hiện có trong dữ liệu chỉ gồm: Cần Thơ, Hà Nội, Hải Phòng, TP.HCM, Đà Nẵng.\n- Một số khách trùng tên, nên đối chiếu theo email hoặc số điện thoại khi cần.\n- Chỉ gửi cho khách đã đồng ý nhận tin marketing. Dữ liệu này chưa có cột đồng ý nhận tin, nên bạn cần kiểm tra thêm theo quy định bảo vệ dữ liệu cá nhân hiện hành.",
+ "ttft_ms": 2243,
+ "type": "result",
+ "duration_ms": 10841,
+ "uuid": "1ce50ed2-661b-42b1-9a5a-079e7893b612",
+ "ttft_stream_ms": 1290,
+ "time_to_request_ms": 485,
+ "first_content_frame_ms": 1290,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

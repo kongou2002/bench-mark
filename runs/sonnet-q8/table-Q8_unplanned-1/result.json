@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 23818,
+ "stop_reason": "end_turn",
+ "session_id": "8b7919f9-2357-41f2-88ec-ec891c2d82d5",
+ "total_cost_usd": 0.1061814,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 17828,
+  "cache_read_input_tokens": 40194,
+  "output_tokens": 3083,
+  "output_tokens_details": {
+   "thinking_tokens": 2466
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17828,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2562,
+    "cache_read_input_tokens": 17173,
+    "cache_creation_input_tokens": 1728,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1728
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 3083,
+   "cacheReadInputTokens": 40194,
+   "cacheCreationInputTokens": 17828,
+   "webSearchRequests": 0,
+   "costUSD": 0.1061814,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2466,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17828,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "**Ốp lưng** là sản phẩm có tổng qty lớn nhất trong các giỏ hàng active, với **112 sản phẩm**.\n\nCác sản phẩm tiếp theo là Màn hình (105), Loa (99), Chuột (94) và Sạc dự phòng (90).\n\nBàn phím và Tai nghe tôi chỉ ước lượng nhanh chứ chưa cộng chính xác. Cả hai đều thấp hơn rõ rệt so với 112.\n\nTôi đã lấy đủ toàn bộ dữ liệu giỏ active (4 trang) để tính.",
+ "ttft_ms": 1588,
+ "type": "result",
+ "duration_ms": 24289,
+ "uuid": "5ccddd25-2889-4ae6-99a5-3fc5db1a83dd",
+ "ttft_stream_ms": 1238,
+ "time_to_request_ms": 433,
+ "first_content_frame_ms": 1238,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}

@@ -1,0 +1,4 @@
+{"tool": "carts_select", "args": {"filters": {"user_id": 11}, "limit": 100}, "resp_chars": 289, "error": false, "resp": "[{\"id\": 16, \"user_id\": 11, \"product\": \"Tai nghe\", \"qty\": 3, \"price\": 350000, \"status\": \"active\"}, {\"id\": 17, \"user_id\": 11, \"product\": \"Màn hình\", \"qty\": 1, \"price\": 4200000, \"status\": \"active\"}, {\"id\": 18, \"user_id\": 11, \"product\": \"Chuột\", \"qty\": 2, \"price\": 250000, \"status\": \"active\"}]"}
+{"tool": "carts_delete", "args": {"id": 16}, "resp_chars": 20, "error": false, "resp": "{\"rows_affected\": 1}"}
+{"tool": "carts_delete", "args": {"id": 17}, "resp_chars": 20, "error": false, "resp": "{\"rows_affected\": 1}"}
+{"tool": "carts_delete", "args": {"id": 18}, "resp_chars": 20, "error": false, "resp": "{\"rows_affected\": 1}"}

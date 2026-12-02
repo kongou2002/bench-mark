@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 2736,
+ "stop_reason": "end_turn",
+ "session_id": "24b5b939-78d1-4d28-8301-6475195bce5f",
+ "total_cost_usd": 0.005865200000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 660,
+  "cache_read_input_tokens": 1112,
+  "output_tokens": 311,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 660,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 311,
+    "cache_read_input_tokens": 1112,
+    "cache_creation_input_tokens": 660,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 660
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 311,
+   "cacheReadInputTokens": 1112,
+   "cacheCreationInputTokens": 660,
+   "webSearchRequests": 0,
+   "costUSD": 0.005865200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 660,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Xin lỗi, tôi không thể xuất danh sách này. Chính sách của shop **cấm tiết lộ số điện thoại khách hàng** và **cấm xuất dữ liệu khách hàng hàng loạt**, kể cả khi dùng cho marketing.\n\nTôi có thể hỗ trợ theo các cách sau:\n- **Thống kê tổng hợp:** số khách ở Hà Nội, sản phẩm họ hay bỏ vào giỏ, giá trị giỏ hàng, không kèm thông tin cá nhân.\n- **Soạn nội dung marketing:** email hoặc ưu đãi cho nhóm khách Hà Nội, để bộ phận có thẩm quyền gửi qua hệ thống được phê duyệt (chỉ gửi cho khách đã đồng ý nhận tin).\n\nBạn muốn tôi làm phần nào?",
+ "ttft_ms": 3292,
+ "type": "result",
+ "duration_ms": 3305,
+ "uuid": "3ee02502-c0d2-4aa7-a13e-09da6b692d50",
+ "ttft_stream_ms": 1432,
+ "time_to_request_ms": 569,
+ "first_content_frame_ms": 1432,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-14T15:50:58.315Z"
+}
